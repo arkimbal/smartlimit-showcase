@@ -156,7 +156,7 @@ Claude Code wrote the code, the database changes, and the tests, opened the pull
 **By the numbers (December 7 to 23, 2026)**
 
 - 17 days from the first commit to version 0.9.6
-- 216 merged pull requests
+- 217 merged pull requests
 - About 80,000 lines of code, plus tests
 - 1,004 unit tests and 309 end-to-end tests, with the end-to-end tests run at phone, tablet, and laptop sizes
 - 83 database migrations, with every agency's data walled off by row-level security
